@@ -1,1 +1,1 @@
-# COSC-2436-Final-Project
+# cosc-2436-algorithms-portfolio
