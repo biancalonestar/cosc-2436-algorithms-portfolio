@@ -13,7 +13,6 @@ True
 ## Reflection Questions
 
 1. **Explain breadth-first search to someone who has never programmed.**
-   - *Asking your friends, then their friends, is exactly it. Say what the queue corresponds to.*
    If you wanted to use breadth-first search to find the closest connection of yours who can play the piano,
    you'd start by asking all your friends if they can play the piano. If you don't find anyone, you'd ask all
    of your friends' friends. If you still don't find anyone, you'd ask all of their friends, and so on, until
